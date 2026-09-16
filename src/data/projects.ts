@@ -45,7 +45,7 @@ export const projectsData: Record<string, Project> = {
     '1': {
         id: '1',
         slug: 'harico-edge',
-        title: 'HARICO EDGE',
+        title: 'Harico Edge',
         location: 'Punawale, Pune',
         status: 'Ongoing',
         type: '2 & 3 BHK Ultra-Premium Homes',
@@ -160,7 +160,7 @@ export const projectsData: Record<string, Project> = {
             { type: '3 BHK Royale', carpet: '1148 sq.ft', price: '₹ 1.18 Cr*', bedrooms: 3 }
         ],
         seo: {
-            title: 'Harico Edge Punawale by Harico Estates | A Joint Venture by Sentosa Developers',
+            title: 'Harico Edge Punawale | Luxury 2 & 3 BHK Flats near Hinjewadi',
             description: 'Harico Edge in Punawale by Harico Estates, a Joint Venture by Sentosa Developers. Ultra-premium 2 & 3 BHK flats starting ₹74 Lacs* near Bhumkar Chowk, 2 mins to Expressway & 12 mins to Hinjewadi. Possession June 2030. MahaRERA P52100031773. Call +91 7744009295.',
             keywords: generateKeywords('edge')
         }
@@ -168,7 +168,7 @@ export const projectsData: Record<string, Project> = {
     '2': {
         id: '2',
         slug: 'harico-divaam',
-        title: 'HARICO DIWAAM',
+        title: 'Harico Diwaam',
         location: 'Kiwale, Pune',
         status: 'Upcoming',
         type: '2 & 3 BHK Ultra-Luxury High-Rise Residences',
@@ -315,7 +315,7 @@ export const projectsData: Record<string, Project> = {
             { title: '3 BHK Grand', image: '/assets/harico-divaam-3bhk-grand-v3.png', carpet: '1108 sq.ft' }
         ],
         seo: {
-            title: 'Harico Diwaam Kiwale by Harico Estates | A Joint Venture by Sentosa Developers',
+            title: 'Harico Diwaam Kiwale | 24-Storey Luxury 2 & 3 BHK Flats',
             description: 'Harico Diwaam in Kiwale Ravet by Harico Estates, a Joint Venture by Sentosa Developers: 24-storey luxury sky towers opposite Sentosa Water Park starting ₹70.00 Lacs* (3 BHK from ₹89.90 Lacs* onwards). Possession Dec 2030. 100+ Amenities, 5 Iconic Sky Towers. MahaRERA PR1260002502389. Call +91 7744009295.',
             keywords: generateKeywords('harico-diwaam')
         }
@@ -323,7 +323,7 @@ export const projectsData: Record<string, Project> = {
     '3': {
         id: '3',
         slug: 'harico-pride',
-        title: 'HARICO PRIDE',
+        title: 'Harico Pride',
         location: 'Punawale, Pune',
         status: 'Ongoing',
         type: 'Spacious 2 & 3 BHK Luxury Residences',
@@ -399,7 +399,7 @@ export const projectsData: Record<string, Project> = {
         reraNumber: 'P52100018471',
         reraQRCodeUrl: 'https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://maharerait.mahaonline.gov.in/?rera=P52100018471',
         seo: {
-            title: 'Harico Pride Punawale by Harico Estates | A Joint Venture by Sentosa Developers',
+            title: 'Harico Pride Punawale | Premium 2 & 3 BHK Residences',
             description: 'Harico Pride in Punawale by Harico Estates, a Joint Venture by Sentosa Developers near Bhiku Vallabh Kale School. Largest carpet layouts, rooftop pool & 2 mins to Expressway. MahaRERA P52100018471. Call +91 7744009295.',
             keywords: generateKeywords('pride')
         }

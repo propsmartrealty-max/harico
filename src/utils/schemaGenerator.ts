@@ -748,7 +748,7 @@ export const initSEO = (project?: Project, prog?: any, article?: Article) => {
         }
 
         updateOGTags(
-            `${project.title} | ${project.location} | Harico Estates`,
+            project.seo?.title || `${project.title} | ${project.location} | Harico Estates`,
             project.description,
             "https://haricoestates.in" + project.image,
             "https://haricoestates.in/project/" + project.slug
@@ -807,7 +807,7 @@ export const initSEO = (project?: Project, prog?: any, article?: Article) => {
         injectSchema(generateFaqSchema(), 'faq-schema');
         
         updateOGTags(
-            "Harico Estates | A Joint Venture by Sentosa Developers | Harico Diwaam & Harico Edge",
+            "Harico Estates | Harico Diwaam Kiwale & Harico Edge Punawale",
             "Harico Estates, a Joint Venture by Sentosa Developers: Ultra-luxury 2 & 3 BHK flats at Harico Diwaam (Kiwale, Dec 2030, Starts ₹70L*, 3 BHK from ₹89.90L*) & Harico Edge (Punawale, June 2030). Call +91 7744009295.",
             "https://haricoestates.in/harico_logo.png",
             "https://haricoestates.in/"

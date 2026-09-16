@@ -56,7 +56,7 @@ app.appendChild(mobileQuickBar);
 // 1. Home Master Route
 router.add('/', () => {
     mainAppContainer.innerHTML = '';
-    document.title = 'Harico Estates | Official Website | Harico Diwaam & Harico Edge Pune';
+    document.title = 'Harico Estates | Harico Diwaam Kiwale & Harico Edge Punawale';
     
     initSEO();
     const metaKeywords = document.querySelector('meta[name="keywords"]');
@@ -240,7 +240,7 @@ router.add('/project', (params, slug) => {
     }
 
     if (project) {
-        document.title = `${project.title} | ${project.location} | Harico Estates`;
+        document.title = project.seo?.title || `${project.title} | ${project.location} | Harico Estates`;
         initSEO(project);
         mainAppContainer.appendChild(createProjectDetails(project));
         mainAppContainer.appendChild(createContactSection());

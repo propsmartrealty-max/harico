@@ -83,6 +83,7 @@ class Router {
             matchedRoute.handler(params, slug);
 
             // --- SEO Metadata Logic ---
+            const cleanUrl = window.location.origin + (normalizedPath === '/' ? '/' : normalizedPath);
             if (slug) {
                 const project = Object.values(projectsData).find(p => p.slug === slug);
                 if (project && project.seo) {
@@ -90,12 +91,12 @@ class Router {
                     MetaManager.setDescription(project.seo.description);
                     MetaManager.setKeywords(project.seo.keywords);
                     MetaManager.setImage(project.image);
-                    MetaManager.setUrl(window.location.href);
+                    MetaManager.setUrl(cleanUrl);
                 } else if (project) {
                     MetaManager.setTitle(`${project.title} | Harico Estates`);
                     MetaManager.setDescription(project.description.slice(0, 160));
                     MetaManager.setImage(project.image);
-                    MetaManager.setUrl(window.location.href);
+                    MetaManager.setUrl(cleanUrl);
                 }
             }
 

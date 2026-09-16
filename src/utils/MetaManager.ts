@@ -68,9 +68,9 @@ export class MetaManager {
     }
 
     static reset() {
-        this.setTitle('Harico Estates | Premium 2 & 3 BHK Flats in Punawale & Kiwale');
-        this.setDescription('Discover luxury 2 & 3 BHK homes in Punawale & Kiwale by Harico Estates (Sentosa Group). Experience premium living with world-class amenities near Wakad & Hinjewadi.');
-        this.setKeywords('Punawale Real Estate, Kiwale Flats, 2 BHK near Wakad, 3 BHK Punawale, Harico Estates, Sentosa Developers Pune, New Projects Punawale');
+        this.setTitle('Harico Estates | Harico Diwaam Kiwale & Harico Edge Punawale');
+        this.setDescription('Official website of Harico Estates by Sentosa Developers. Luxury 2 & 3 BHK flats at Harico Diwaam (Kiwale, from ₹70L*) & Harico Edge (Punawale, from ₹74L*). Direct developer pricing & VIP visits: +91 7744009295.');
+        this.setKeywords('Harico Estates, Harico Estates Pune, Sentosa Developers, Harico Diwaam, Harico Edge, Harico Pride, 2 BHK Flats Punawale, 3 BHK Flats Kiwale');
         this.setImage('/harico_logo.png');
         this.setUrl(window.location.origin);
 

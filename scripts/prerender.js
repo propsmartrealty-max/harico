@@ -21,7 +21,7 @@ const projects = [
   {
     slug: 'harico-edge',
     id: '1',
-    title: 'Harico Edge Punawale by Harico Estates | A Joint Venture by Sentosa Developers',
+    title: 'Harico Edge Punawale | Luxury 2 & 3 BHK Flats near Hinjewadi',
     name: 'Harico Edge',
     location: 'Punawale, Pune',
     price: 'Starts ₹74.00 Lacs*',
@@ -57,7 +57,7 @@ const projects = [
   {
     slug: 'harico-divaam',
     id: '2',
-    title: 'Harico Diwaam Kiwale by Harico Estates | A Joint Venture by Sentosa Developers',
+    title: 'Harico Diwaam Kiwale | 24-Storey Luxury 2 & 3 BHK Flats',
     name: 'Harico Diwaam',
     location: 'Kiwale-Ravet, Pune',
     price: 'Starts ₹70.00 Lacs*',
@@ -96,7 +96,7 @@ const projects = [
   {
     slug: 'harico-pride',
     id: '3',
-    title: 'Harico Pride Punawale | Sentosa Developers | 2 & 3 BHK Ready & Near-Possession Flats',
+    title: 'Harico Pride Punawale | Premium 2 & 3 BHK Residences',
     name: 'Harico Pride',
     location: 'Punawale, Pune',
     price: 'Starts ₹78.00 Lacs*',
@@ -515,7 +515,7 @@ projects.forEach(project => {
       "@type": "AggregateRating",
       "itemReviewed": {
         "@type": "Product",
-        "name": `${project.title} — Luxury 2 & 3 BHK Flats in ${project.location}`,
+        "name": `${project.name} — Luxury 2 & 3 BHK Flats in ${project.location}`,
         "image": `https://haricoestates.in${project.image}`
       },
       "ratingValue": 4.9,
@@ -528,7 +528,7 @@ projects.forEach(project => {
         "@type": "Review",
         "itemReviewed": {
           "@type": "Product",
-          "name": `${project.title} — Luxury 2 & 3 BHK Flats in ${project.location}`,
+          "name": `${project.name} — Luxury 2 & 3 BHK Flats in ${project.location}`,
           "image": `https://haricoestates.in${project.image}`
         },
         "reviewRating": {

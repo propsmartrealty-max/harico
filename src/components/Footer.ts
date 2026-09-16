@@ -52,9 +52,9 @@ export function createFooter(): HTMLElement {
         <div class="footer-col">
           <h4 class="footer-heading">Flagship Projects</h4>
           <ul class="footer-links">
-            <li><a href="/project/harico-divaam">HARICO DIWAAM (Kiwale)</a></li>
-            <li><a href="/project/harico-edge">HARICO EDGE (Punawale)</a></li>
-            <li><a href="/project/harico-pride">HARICO PRIDE (Punawale)</a></li>
+            <li><a href="/project/harico-divaam">Harico Diwaam (Kiwale)</a></li>
+            <li><a href="/project/harico-edge">Harico Edge (Punawale)</a></li>
+            <li><a href="/project/harico-pride">Harico Pride (Punawale)</a></li>
             <li><a href="/articles/harico-diwaam-kiwale-buyer-guide">Diwaam Buyer Guide 2026</a></li>
             <li><a href="/articles/harico-diwaam-amenities-deep-dive">Diwaam Amenities Guide</a></li>
             <li><a href="/articles/harico-diwaam-investment-analysis-2026">Diwaam Investment ROI</a></li>
