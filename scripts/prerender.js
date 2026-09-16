@@ -1726,7 +1726,7 @@ const urlEntries = [
     loc: `https://haricoestates.in/project/${p.slug}`,
     priority: '1.0',
     images: [
-      { loc: `https://haricoestates.in${p.image}`, title: `${p.name} Punawale Kiwale Pune`, caption: p.description }
+      { loc: p.image.startsWith('http') ? p.image : `https://haricoestates.in${p.image}`, title: `${p.name} Punawale Kiwale Pune`, caption: p.description }
     ]
   })),
   ...programmaticPages.map(p => ({
