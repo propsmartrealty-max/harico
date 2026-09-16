@@ -16,7 +16,7 @@ if (!fs.existsSync(distDir)) {
 
 // 1. Validate JSON-LD in dist/index.html
 const indexHtml = fs.readFileSync(path.join(distDir, 'index.html'), 'utf8');
-const schemaMatches = [...indexHtml.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
+const schemaMatches = [...indexHtml.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)];
 
 if (schemaMatches.length === 0) {
   console.error('[Validator] FAILED: No JSON-LD schema found in dist/index.html');

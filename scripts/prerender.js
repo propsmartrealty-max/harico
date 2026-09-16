@@ -513,18 +513,29 @@ projects.forEach(project => {
     },
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": project.slug === 'harico-divaam' ? "148" : "126",
-      "bestRating": "5",
-      "worstRating": "1"
+      "itemReviewed": {
+        "@type": "Product",
+        "name": `${project.title} — Luxury 2 & 3 BHK Flats in ${project.location}`,
+        "image": `https://haricoestates.in${project.image}`
+      },
+      "ratingValue": 4.9,
+      "reviewCount": project.slug === 'harico-divaam' ? 148 : 126,
+      "bestRating": 5,
+      "worstRating": 1
     },
     "review": [
       {
         "@type": "Review",
+        "itemReviewed": {
+          "@type": "Product",
+          "name": `${project.title} — Luxury 2 & 3 BHK Flats in ${project.location}`,
+          "image": `https://haricoestates.in${project.image}`
+        },
         "reviewRating": {
           "@type": "Rating",
-          "ratingValue": "5",
-          "bestRating": "5"
+          "ratingValue": 5,
+          "bestRating": 5,
+          "worstRating": 1
         },
         "author": {
           "@type": "Person",
@@ -540,10 +551,10 @@ projects.forEach(project => {
 
   const schemaTags = `
   <link rel="canonical" href="https://haricoestates.in/project/${project.slug}" />
-  <script type="application/ld+json">${JSON.stringify(projectSchema)}</script>
-  <script type="application/ld+json">${JSON.stringify(productSchema)}</script>
-  <script type="application/ld+json">${JSON.stringify(breadcrumbSchema)}</script>
-  <script type="application/ld+json">${JSON.stringify(faqSchema)}</script>
+  <script id="project-schema" type="application/ld+json">${JSON.stringify(projectSchema)}</script>
+  <script id="product-schema" type="application/ld+json">${JSON.stringify(productSchema)}</script>
+  <script id="breadcrumb-schema" type="application/ld+json">${JSON.stringify(breadcrumbSchema)}</script>
+  <script id="project-faq-schema" type="application/ld+json">${JSON.stringify(faqSchema)}</script>
   `;
 
   if (html.includes('<head>')) {
@@ -1078,18 +1089,29 @@ const homeProductSchema = {
   },
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "148",
-    "bestRating": "5",
-    "worstRating": "1"
+    "itemReviewed": {
+      "@type": "Product",
+      "name": "Harico Estates — Ultra-Luxury 2 & 3 BHK Flats in Pune",
+      "image": "https://haricoestates.in/assets/harico-divaam-hero.jpg"
+    },
+    "ratingValue": 4.9,
+    "reviewCount": 148,
+    "bestRating": 5,
+    "worstRating": 1
   },
   "review": [
     {
       "@type": "Review",
+      "itemReviewed": {
+        "@type": "Product",
+        "name": "Harico Estates — Ultra-Luxury 2 & 3 BHK Flats in Pune",
+        "image": "https://haricoestates.in/assets/harico-divaam-hero.jpg"
+      },
       "reviewRating": {
         "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
+        "ratingValue": 5,
+        "bestRating": 5,
+        "worstRating": 1
       },
       "author": {
         "@type": "Person",
@@ -1542,10 +1564,10 @@ let rootHtml = template;
 rootHtml = rootHtml.replace(/<link rel="canonical"[\s\S]*?>/is, '');
 const rootSchemaTag = `
   <link rel="canonical" href="https://haricoestates.in/" />
-  <script type="application/ld+json">${JSON.stringify(websiteSchema)}</script>
-  <script type="application/ld+json">${JSON.stringify(orgSchema)}</script>
-  <script type="application/ld+json">${JSON.stringify(homeProductSchema)}</script>
-  <script type="application/ld+json">${JSON.stringify(homeFaqSchema)}</script>
+  <script id="website-schema" type="application/ld+json">${JSON.stringify(websiteSchema)}</script>
+  <script id="org-schema" type="application/ld+json">${JSON.stringify(orgSchema)}</script>
+  <script id="product-schema" type="application/ld+json">${JSON.stringify(homeProductSchema)}</script>
+  <script id="faq-schema" type="application/ld+json">${JSON.stringify(homeFaqSchema)}</script>
 `;
 if (rootHtml.includes('<head>')) {
   rootHtml = rootHtml.replace('<head>', '<head>\n' + rootSchemaTag);

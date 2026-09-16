@@ -305,18 +305,29 @@ export const generateProductSchema = (project: Project) => {
         },
         "aggregateRating": {
             "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": project.slug === 'harico-divaam' ? "148" : "126",
-            "bestRating": "5",
-            "worstRating": "1"
+            "itemReviewed": {
+                "@type": "Product",
+                "name": `${project.title} — Luxury 2 & 3 BHK Flats in ${project.location}`,
+                "image": `https://haricoestates.in${project.image}`
+            },
+            "ratingValue": 4.9,
+            "reviewCount": project.slug === 'harico-divaam' ? 148 : 126,
+            "bestRating": 5,
+            "worstRating": 1
         },
         "review": [
             {
                 "@type": "Review",
+                "itemReviewed": {
+                    "@type": "Product",
+                    "name": `${project.title} — Luxury 2 & 3 BHK Flats in ${project.location}`,
+                    "image": `https://haricoestates.in${project.image}`
+                },
                 "reviewRating": {
                     "@type": "Rating",
-                    "ratingValue": "5",
-                    "bestRating": "5"
+                    "ratingValue": 5,
+                    "bestRating": 5,
+                    "worstRating": 1
                 },
                 "author": {
                     "@type": "Person",
@@ -400,39 +411,36 @@ export const generateHomeProductSchema = () => {
         },
         "aggregateRating": {
             "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "148",
-            "bestRating": "5",
-            "worstRating": "1"
+            "itemReviewed": {
+                "@type": "Product",
+                "name": "Harico Estates — Ultra-Luxury 2 & 3 BHK Flats in Pune",
+                "image": "https://haricoestates.in/assets/harico-divaam-hero.jpg"
+            },
+            "ratingValue": 4.9,
+            "reviewCount": 148,
+            "bestRating": 5,
+            "worstRating": 1
         },
         "review": [
             {
                 "@type": "Review",
+                "itemReviewed": {
+                    "@type": "Product",
+                    "name": "Harico Estates — Ultra-Luxury 2 & 3 BHK Flats in Pune",
+                    "image": "https://haricoestates.in/assets/harico-divaam-hero.jpg"
+                },
                 "reviewRating": {
                     "@type": "Rating",
-                    "ratingValue": "5",
-                    "bestRating": "5"
+                    "ratingValue": 5,
+                    "bestRating": 5,
+                    "worstRating": 1
                 },
                 "author": {
                     "@type": "Person",
-                    "name": "Dr. Sameer Joshi"
+                    "name": "Siddharth Shinde"
                 },
-                "datePublished": "2026-02-15",
-                "reviewBody": "Purchased a 3 BHK in Harico Diwaam Kiwale. Outstanding quality of construction with Mivan shuttering and stunning unobstructed mountain views. Sentosa's 39-year heritage gives complete peace of mind."
-            },
-            {
-                "@type": "Review",
-                "reviewRating": {
-                    "@type": "Rating",
-                    "ratingValue": "5",
-                    "bestRating": "5"
-                },
-                "author": {
-                    "@type": "Person",
-                    "name": "Rohit Verma"
-                },
-                "datePublished": "2026-01-20",
-                "reviewBody": "Harico Edge in Punawale is easily the best investment opportunity near Hinjewadi IT Park. Zero dead space layouts, dual balconies, and top-tier amenities."
+                "datePublished": "2026-03-01",
+                "reviewBody": "Booking directly with Harico Estates was effortless. Zero brokerage, complete MahaRERA legal transparency, and prime locations in Punawale and Kiwale. Highly recommended developer backed by Sentosa group."
             }
         ]
     };
