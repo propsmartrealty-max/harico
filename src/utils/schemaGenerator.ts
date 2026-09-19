@@ -90,7 +90,7 @@ export const generateOrganizationSchema = () => {
                         "@type": "ApartmentComplex",
                         "name": "Harico Edge",
                         "description": "2 & 3 BHK Ultra-Premium Homes in Punawale, Pune",
-                        "url": "https://haricoestates.in/project/harico-edge"
+                        "url": "https://haricoestates.in/project/harico-edge-punawale"
                     },
                     "priceCurrency": "INR",
                     "price": "7400000",
@@ -106,9 +106,9 @@ export const generateOrganizationSchema = () => {
                     "@type": "Offer",
                     "itemOffered": {
                         "@type": "ApartmentComplex",
-                        "name": "Harico Divaam",
+                        "name": "Harico Diwaam",
                         "description": "2 & 3 BHK High-Rise 24-Storey Residences in Kiwale-Ravet, Pune",
-                        "url": "https://haricoestates.in/project/harico-divaam"
+                        "url": "https://haricoestates.in/project/harico-diwaam-kiwale"
                     },
                     "priceCurrency": "INR",
                     "price": "7000000",
@@ -126,7 +126,7 @@ export const generateOrganizationSchema = () => {
                         "@type": "ApartmentComplex",
                         "name": "Harico Pride",
                         "description": "Spacious 2 & 3 BHK Luxury Residences in Punawale, Pune",
-                        "url": "https://haricoestates.in/project/harico-pride"
+                        "url": "https://haricoestates.in/project/harico-pride-punawale"
                     },
                     "priceCurrency": "INR",
                     "price": "7800000"
@@ -144,11 +144,11 @@ export const generateOrganizationSchema = () => {
 
 export const generateProjectSchema = (project: Project) => {
     let alternateNames = [`Sentosa ${project.title}`, `${project.title} by Sentosa Group`];
-    if (project.slug === 'harico-divaam') {
+    if (project.slug === 'harico-diwaam-kiwale' || project.slug === 'harico-divaam' || project.slug === 'harico-diwaam') {
         alternateNames = [
             'Harico Diwaam',
-            'Harico Divaam Kiwale',
             'Harico Diwaam Kiwale',
+            'Harico Divaam Kiwale',
             'Sentosa Harico Divaam',
             'Sentosa Harico Diwaam',
             'Sentosa Divaam',
@@ -159,7 +159,7 @@ export const generateProjectSchema = (project: Project) => {
             'Harico Estates Diwaam',
             'Codename Divine Kiwale'
         ];
-    } else if (project.slug === 'harico-edge') {
+    } else if (project.slug === 'harico-edge-punawale' || project.slug === 'harico-edge') {
         alternateNames = [
             'Harico Edge Punawale',
             'Sentosa Harico Edge',
@@ -169,7 +169,7 @@ export const generateProjectSchema = (project: Project) => {
             'Harico Estates Edge',
             'Harico Edge by Sentosa'
         ];
-    } else if (project.slug === 'harico-pride') {
+    } else if (project.slug === 'harico-pride-punawale' || project.slug === 'harico-pride') {
         alternateNames = [
             'Harico Pride Punawale',
             'Sentosa Harico Pride',
@@ -177,6 +177,8 @@ export const generateProjectSchema = (project: Project) => {
             'Harico Estates Pride'
         ];
     }
+
+    const isDiwaam = project.slug === 'harico-diwaam-kiwale' || project.slug === 'harico-divaam' || project.slug === 'harico-diwaam';
 
     return {
         "@context": "https://schema.org",
@@ -201,10 +203,10 @@ export const generateProjectSchema = (project: Project) => {
         },
         "geo": {
             "@type": "GeoCoordinates",
-            "latitude": project.slug === 'harico-divaam' ? "18.6738" : "18.6366",
-            "longitude": project.slug === 'harico-divaam' ? "73.7225" : "73.7483"
+            "latitude": isDiwaam ? "18.6738" : "18.6366",
+            "longitude": isDiwaam ? "73.7225" : "73.7483"
         },
-        "hasMap": project.slug === 'harico-divaam' ? "https://www.google.com/maps?q=harico+divaam" : "https://www.google.com/maps?q=harico+estates",
+        "hasMap": isDiwaam ? "https://www.google.com/maps?q=harico+divaam" : "https://www.google.com/maps?q=harico+estates",
         "amenityFeature": Array.isArray(project.amenities)
             ? (typeof project.amenities[0] === 'string'
                 ? project.amenities.map((a: any) => ({ "@type": "LocationFeatureSpecification", "name": a, "value": true }))
@@ -256,8 +258,8 @@ export const generateProductSchema = (project: Project) => {
         "offers": {
             "@type": "AggregateOffer",
             "priceCurrency": "INR",
-            "lowPrice": project.slug === 'harico-divaam' ? "7000000" : (project.slug === 'harico-edge' ? "7400000" : "7800000"),
-            "highPrice": project.slug === 'harico-divaam' ? "10800000" : (project.slug === 'harico-edge' ? "11800000" : "11500000"),
+            "lowPrice": (project.slug === 'harico-diwaam-kiwale' || project.slug === 'harico-divaam' || project.slug === 'harico-diwaam') ? "7000000" : ((project.slug === 'harico-edge-punawale' || project.slug === 'harico-edge') ? "7400000" : "7800000"),
+            "highPrice": (project.slug === 'harico-diwaam-kiwale' || project.slug === 'harico-divaam' || project.slug === 'harico-diwaam') ? "10800000" : ((project.slug === 'harico-edge-punawale' || project.slug === 'harico-edge') ? "11800000" : "11500000"),
             "offerCount": "120",
             "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
@@ -311,7 +313,7 @@ export const generateProductSchema = (project: Project) => {
                 "image": `https://haricoestates.in${project.image}`
             },
             "ratingValue": 4.9,
-            "reviewCount": project.slug === 'harico-divaam' ? 148 : 126,
+            "reviewCount": (project.slug === 'harico-diwaam-kiwale' || project.slug === 'harico-divaam' || project.slug === 'harico-diwaam') ? 148 : 126,
             "bestRating": 5,
             "worstRating": 1
         },
@@ -331,10 +333,10 @@ export const generateProductSchema = (project: Project) => {
                 },
                 "author": {
                     "@type": "Person",
-                    "name": project.slug === 'harico-divaam' ? "Vikram Malhotra" : "Aniket Kulkarni"
+                    "name": (project.slug === 'harico-diwaam-kiwale' || project.slug === 'harico-divaam' || project.slug === 'harico-diwaam') ? "Vikram Malhotra" : "Aniket Kulkarni"
                 },
                 "datePublished": "2026-02-18",
-                "reviewBody": project.slug === 'harico-divaam'
+                "reviewBody": (project.slug === 'harico-diwaam-kiwale' || project.slug === 'harico-divaam' || project.slug === 'harico-diwaam')
                     ? "Harico Diwaam is the finest high-rise development in Kiwale Ravet. 24 storeys with stunning views of Sentosa and Sahyadri mountains. Very transparent booking process and trusted Sentosa developers."
                     : "Booked our 3 BHK flat at Harico Edge Punawale. The layout is zero wastage, dual balconies are huge, and connectivity to Bhumkar Chowk and Hinjewadi IT Park is incredible."
             }
@@ -449,7 +451,7 @@ export const generateHomeProductSchema = () => {
 export const generateProjectFaqSchema = (project: Project) => {
     let faqs: { name: string, text: string }[] = [];
 
-    if (project.slug === 'harico-edge') {
+    if (project.slug === 'harico-edge-punawale' || project.slug === 'harico-edge') {
         faqs = [
             {
                 name: "What is the price of 2 BHK and 3 BHK flats at Harico Edge Punawale?",
@@ -464,7 +466,7 @@ export const generateProjectFaqSchema = (project: Project) => {
                 text: "Harico Edge is just 10 minutes from Phoenix Mall of the Millennium (Wakad), 2 minutes from Mumbai-Pune Expressway, and 15 minutes from Hinjewadi Rajiv Gandhi Infotech Park Phase 1."
             }
         ];
-    } else if (project.slug === 'harico-divaam') {
+    } else if (project.slug === 'harico-diwaam-kiwale' || project.slug === 'harico-divaam' || project.slug === 'harico-diwaam') {
         faqs = [
             {
                 name: "What is the starting price for 2 BHK and 3 BHK flats in Harico Divaam / Diwaam Kiwale?",

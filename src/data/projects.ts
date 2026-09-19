@@ -44,7 +44,7 @@ import { generateKeywords } from './seo_strategy';
 export const projectsData: Record<string, Project> = {
     '1': {
         id: '1',
-        slug: 'harico-edge',
+        slug: 'harico-edge-punawale',
         title: 'Harico Edge',
         location: 'Punawale, Pune',
         status: 'Ongoing',
@@ -167,7 +167,7 @@ export const projectsData: Record<string, Project> = {
     },
     '2': {
         id: '2',
-        slug: 'harico-divaam',
+        slug: 'harico-diwaam-kiwale',
         title: 'Harico Diwaam',
         location: 'Kiwale, Pune',
         status: 'Upcoming',
@@ -322,7 +322,7 @@ export const projectsData: Record<string, Project> = {
     },
     '3': {
         id: '3',
-        slug: 'harico-pride',
+        slug: 'harico-pride-punawale',
         title: 'Harico Pride',
         location: 'Punawale, Pune',
         status: 'Ongoing',

@@ -19,7 +19,7 @@ export function createHero(): HTMLElement {
       </div>
 
       <!-- Mega Launch Alert Capsule -->
-      <a href="/project/harico-divaam" class="hero-launch-banner-pill liquid-glass-pill fade-in-up">
+      <a href="/project/harico-diwaam-kiwale" class="hero-launch-banner-pill liquid-glass-pill fade-in-up">
         <span class="launch-live-dot"></span>
         <span class="launch-text-bold">🚨 MEGA NEW LAUNCH:</span>
         <span class="launch-text-sub">Harico Diwaam Kiwale (Tallest 24-Storey Towers | Dec 2030)</span>
@@ -644,9 +644,9 @@ export function createHero(): HTMLElement {
     searchBtn?.addEventListener('click', () => {
       const loc = locSelect?.value;
       if (loc === 'kiwale') {
-        router.navigate('/project/harico-divaam');
+        router.navigate('/project/harico-diwaam-kiwale');
       } else if (loc === 'punawale') {
-        router.navigate('/project/harico-edge');
+        router.navigate('/project/harico-edge-punawale');
       } else {
         router.navigate('/projects');
       }

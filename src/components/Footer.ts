@@ -52,9 +52,9 @@ export function createFooter(): HTMLElement {
         <div class="footer-col">
           <h4 class="footer-heading">Flagship Projects</h4>
           <ul class="footer-links">
-            <li><a href="/project/harico-divaam">Harico Diwaam (Kiwale)</a></li>
-            <li><a href="/project/harico-edge">Harico Edge (Punawale)</a></li>
-            <li><a href="/project/harico-pride">Harico Pride (Punawale)</a></li>
+            <li><a href="/project/harico-diwaam-kiwale">Harico Diwaam (Kiwale)</a></li>
+            <li><a href="/project/harico-edge-punawale">Harico Edge (Punawale)</a></li>
+            <li><a href="/project/harico-pride-punawale">Harico Pride (Punawale)</a></li>
             <li><a href="/articles/harico-diwaam-kiwale-buyer-guide">Diwaam Buyer Guide 2026</a></li>
             <li><a href="/articles/harico-diwaam-amenities-deep-dive">Diwaam Amenities Guide</a></li>
             <li><a href="/articles/harico-diwaam-investment-analysis-2026">Diwaam Investment ROI</a></li>
@@ -128,11 +128,11 @@ export function createFooter(): HTMLElement {
         <h5 class="seo-heading">Strategic Real Estate Entity Network • Punawale — Kiwale — Tathawade</h5>
         
         <p class="seo-text mt-xs">
-            <strong>🔥 Punawale Real Estate Market:</strong> <a href="/location/punawale" class="seo-link">Punawale Real Estate</a> | <a href="/flats/2-bhk-flats-in-punawale" class="seo-link">2 BHK Flats in Punawale</a> | <a href="/flats/3-bhk-flats-in-punawale" class="seo-link">3 BHK Flats in Punawale</a> | Harico Edge Punawale | Harico Pride Punawale | Sentosa Edge | Sentosa Ekam | Sentosa Pride Phase 1, 2 & 3 | Flats near Bhumkar Chowk | Flats near Hinjewadi IT Park | Flats near Mumbai-Pune Expressway | Flats for sale Punawale | New Launch Punawale | Luxury Flats Punawale | 2 BHK under 75 lakh Punawale | 3 BHK under 1 crore Punawale.
+            <strong>🔥 Punawale Real Estate Market:</strong> <a href="/location/punawale" class="seo-link">Punawale Real Estate</a> | <a href="/flats/2-bhk-flats-in-punawale" class="seo-link">2 BHK Flats in Punawale</a> | <a href="/flats/3-bhk-flats-in-punawale" class="seo-link">3 BHK Flats in Punawale</a> | <a href="/project/harico-edge-punawale" class="seo-link">Harico Edge Punawale</a> | <a href="/project/harico-pride-punawale" class="seo-link">Harico Pride Punawale</a> | Sentosa Edge | Sentosa Ekam | Sentosa Pride Phase 1, 2 & 3 | Flats near Bhumkar Chowk | Flats near Hinjewadi IT Park | Flats near Mumbai-Pune Expressway | Flats for sale Punawale | New Launch Punawale | Luxury Flats Punawale | 2 BHK under 75 lakh Punawale | 3 BHK under 1 crore Punawale.
         </p>
 
         <p class="seo-text mt-xs">
-            <strong>🔥 Kiwale Real Estate Market:</strong> <a href="/location/kiwale" class="seo-link">Kiwale Real Estate</a> | <a href="/flats/2-bhk-flats-in-kiwale" class="seo-link">2 BHK Flats Kiwale</a> | <a href="/flats/3-bhk-flats-in-kiwale" class="seo-link">3 BHK Flats Kiwale</a> | <a href="/project/harico-divaam" class="seo-link">Harico Diwaam Kiwale</a> | Sentosa Harico Diwaam | Tallest 24-Storey Towers Kiwale | Flats opposite Sentosa Water Park | Flats near Mukai Chowk | Flats near Ravet | Flats near Dehu Road | Kiwale Property Investment | New Launch Flats Kiwale | 2 BHK under 75 lakh Kiwale | 3 BHK Luxury High-Rise Kiwale.
+            <strong>🔥 Kiwale Real Estate Market:</strong> <a href="/location/kiwale" class="seo-link">Kiwale Real Estate</a> | <a href="/flats/2-bhk-flats-in-kiwale" class="seo-link">2 BHK Flats Kiwale</a> | <a href="/flats/3-bhk-flats-in-kiwale" class="seo-link">3 BHK Flats Kiwale</a> | <a href="/project/harico-diwaam-kiwale" class="seo-link">Harico Diwaam Kiwale</a> | Sentosa Harico Diwaam | Tallest 24-Storey Towers Kiwale | Flats opposite Sentosa Water Park | Flats near Mukai Chowk | Flats near Ravet | Flats near Dehu Road | Kiwale Property Investment | New Launch Flats Kiwale | 2 BHK under 75 lakh Kiwale | 3 BHK Luxury High-Rise Kiwale.
         </p>
 
         <p class="seo-text mt-xs">

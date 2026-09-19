@@ -1179,6 +1179,8 @@ export const generateKeywords = (
   let list: string[] = [];
 
   switch (type) {
+    case 'harico-diwaam-kiwale':
+    case 'harico-divaam-kiwale':
     case 'harico-diwaam':
     case 'harico-divaam':
     case 'diwaam':
@@ -1261,6 +1263,7 @@ export const generateKeywords = (
       break;
     case 'edge':
     case 'harico-edge':
+    case 'harico-edge-punawale':
       list = [
         ...focusHaricoPunawaleKeywords,
         ...focusSentosaPunawaleKeywords.slice(0, 10),
@@ -1275,6 +1278,7 @@ export const generateKeywords = (
       break;
     case 'pride':
     case 'harico-pride':
+    case 'harico-pride-punawale':
       list = [
         ...focusHaricoPunawaleKeywords,
         ...focusSentosaPunawaleKeywords.slice(0, 10),

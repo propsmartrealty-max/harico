@@ -214,9 +214,12 @@ programmaticRoutes.forEach(prog => {
 
 // 4. Project Detail Dynamic Handler
 const legacySlugs: Record<string, string> = {
-    '2-3-bhk-flats-in-kiwale-harico-divaam': 'harico-divaam',
-    'harico-edge-punawale': 'harico-edge',
-    'harico-pride-punawale': 'harico-pride'
+    'harico-edge': 'harico-edge-punawale',
+    'harico-divaam': 'harico-diwaam-kiwale',
+    'harico-diwaam': 'harico-diwaam-kiwale',
+    'harico-pride': 'harico-pride-punawale',
+    '2-3-bhk-flats-in-kiwale-harico-divaam': 'harico-diwaam-kiwale',
+    'harico-divaam-kiwale': 'harico-diwaam-kiwale'
 };
 
 router.add('/project', (params, slug) => {

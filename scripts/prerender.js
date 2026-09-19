@@ -19,7 +19,7 @@ const globalKeywords = 'Harico Diwaam, Harico Diwaam Kiwale, Sentosa Punawale, S
 
 const projects = [
   {
-    slug: 'harico-edge',
+    slug: 'harico-edge-punawale',
     id: '1',
     title: 'Harico Edge Punawale | Luxury 2 & 3 BHK Flats near Hinjewadi',
     name: 'Harico Edge',
@@ -55,7 +55,7 @@ const projects = [
     ]
   },
   {
-    slug: 'harico-divaam',
+    slug: 'harico-diwaam-kiwale',
     id: '2',
     title: 'Harico Diwaam Kiwale | 24-Storey Luxury 2 & 3 BHK Flats',
     name: 'Harico Diwaam',
@@ -94,7 +94,7 @@ const projects = [
     ]
   },
   {
-    slug: 'harico-pride',
+    slug: 'harico-pride-punawale',
     id: '3',
     title: 'Harico Pride Punawale | Premium 2 & 3 BHK Residences',
     name: 'Harico Pride',
@@ -275,9 +275,9 @@ const clusterFooterHtml = `
           <div>
             <strong style="color:#0A192F; display:block; margin-bottom:6px;">Flagship Projects</strong>
             <ul style="list-style:none; padding:0; margin:0;">
-              <li><a href="/project/harico-divaam" style="color:#2563EB; text-decoration:none;">Harico Diwaam Kiwale (2 & 3 BHK)</a></li>
-              <li><a href="/project/harico-edge" style="color:#2563EB; text-decoration:none;">Harico Edge Punawale (2 & 3 BHK)</a></li>
-              <li><a href="/project/harico-pride" style="color:#2563EB; text-decoration:none;">Harico Pride Punawale (2 & 3 BHK)</a></li>
+              <li><a href="/project/harico-diwaam-kiwale" style="color:#2563EB; text-decoration:none;">Harico Diwaam Kiwale (2 & 3 BHK)</a></li>
+              <li><a href="/project/harico-edge-punawale" style="color:#2563EB; text-decoration:none;">Harico Edge Punawale (2 & 3 BHK)</a></li>
+              <li><a href="/project/harico-pride-punawale" style="color:#2563EB; text-decoration:none;">Harico Pride Punawale (2 & 3 BHK)</a></li>
               <li><a href="/harico-new-launch" style="color:#2563EB; text-decoration:none;">Harico New Launch Kiwale 2026</a></li>
               <li><a href="/harico-diwaam-kiwale" style="color:#2563EB; text-decoration:none;">Harico Diwaam 24-Storey Towers</a></li>
             </ul>
@@ -314,9 +314,9 @@ const clusterFooterHtml = `
               <li><a href="/developer/sentosa-developers-pune" style="color:#2563EB; text-decoration:none;">Sentosa Developers Pune (Since 1987)</a></li>
               <li><a href="/location/punawale" style="color:#2563EB; text-decoration:none;">Sentosa & Harico Punawale Hub</a></li>
               <li><a href="/location/kiwale" style="color:#2563EB; text-decoration:none;">Sentosa & Harico Kiwale Hub</a></li>
-              <li><a href="/project/harico-edge" style="color:#2563EB; text-decoration:none;">Sentosa Harico Edge Punawale</a></li>
-              <li><a href="/project/harico-pride" style="color:#2563EB; text-decoration:none;">Sentosa Harico Pride Punawale</a></li>
-              <li><a href="/project/harico-divaam" style="color:#2563EB; text-decoration:none;">Sentosa Harico Diwaam Kiwale</a></li>
+              <li><a href="/project/harico-edge-punawale" style="color:#2563EB; text-decoration:none;">Sentosa Harico Edge Punawale</a></li>
+              <li><a href="/project/harico-pride-punawale" style="color:#2563EB; text-decoration:none;">Sentosa Harico Pride Punawale</a></li>
+              <li><a href="/project/harico-diwaam-kiwale" style="color:#2563EB; text-decoration:none;">Sentosa Harico Diwaam Kiwale</a></li>
             </ul>
           </div>
 
@@ -858,19 +858,19 @@ programmaticPages.forEach(page => {
           <h2 style="font-size:24px; color:#0A192F; margin-bottom:15px;">Flagship Real Estate Landmarks</h2>
           <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:20px;">
             <div style="background:#F8FAFC; border:1px solid #E2E8F0; padding:20px; border-radius:8px;">
-              <h3 style="margin-top:0; color:#0A192F;"><a href="/project/harico-divaam" style="color:#0A192F; text-decoration:none;">Harico Diwaam / Divaam (Kiwale)</a></h3>
+              <h3 style="margin-top:0; color:#0A192F;"><a href="/project/harico-diwaam-kiwale" style="color:#0A192F; text-decoration:none;">Harico Diwaam / Divaam (Kiwale)</a></h3>
               <p style="color:#64748B; font-size:14px;">🔥 Major New Launch: Tallest 24-Storey towers opposite Sentosa Water Park with 2 BHK starting ₹70 Lacs* & 3 BHK from ₹89.90 Lacs*. Possession Dec 2030. MahaRERA PR1260002502389.</p>
-              <a href="/project/harico-divaam" style="color:#D4AF37; font-weight:bold; text-decoration:none;">Explore Harico Diwaam &rarr;</a>
+              <a href="/project/harico-diwaam-kiwale" style="color:#D4AF37; font-weight:bold; text-decoration:none;">Explore Harico Diwaam &rarr;</a>
             </div>
             <div style="background:#F8FAFC; border:1px solid #E2E8F0; padding:20px; border-radius:8px;">
-              <h3 style="margin-top:0; color:#0A192F;"><a href="/project/harico-edge" style="color:#0A192F; text-decoration:none;">Harico Edge (Punawale)</a></h3>
+              <h3 style="margin-top:0; color:#0A192F;"><a href="/project/harico-edge-punawale" style="color:#0A192F; text-decoration:none;">Harico Edge (Punawale)</a></h3>
               <p style="color:#64748B; font-size:14px;">Luxury 2 & 3 BHK with dual private balconies starting ₹74 Lacs* near Bhumkar Chowk. Possession June 2030. MahaRERA P52100031773.</p>
-              <a href="/project/harico-edge" style="color:#D4AF37; font-weight:bold; text-decoration:none;">Explore Harico Edge &rarr;</a>
+              <a href="/project/harico-edge-punawale" style="color:#D4AF37; font-weight:bold; text-decoration:none;">Explore Harico Edge &rarr;</a>
             </div>
             <div style="background:#F8FAFC; border:1px solid #E2E8F0; padding:20px; border-radius:8px;">
-              <h3 style="margin-top:0; color:#0A192F;"><a href="/project/harico-pride" style="color:#0A192F; text-decoration:none;">Harico Pride (Punawale)</a></h3>
+              <h3 style="margin-top:0; color:#0A192F;"><a href="/project/harico-pride-punawale" style="color:#0A192F; text-decoration:none;">Harico Pride (Punawale)</a></h3>
               <p style="color:#64748B; font-size:14px;">Spacious 2 & 3 BHK with rooftop infinity pool starting ₹78 Lacs*. Possession June 2027. MahaRERA P52100018471.</p>
-              <a href="/project/harico-pride" style="color:#D4AF37; font-weight:bold; text-decoration:none;">Explore Harico Pride &rarr;</a>
+              <a href="/project/harico-pride-punawale" style="color:#D4AF37; font-weight:bold; text-decoration:none;">Explore Harico Pride &rarr;</a>
             </div>
           </div>
         </section>
@@ -1604,7 +1604,7 @@ const rootSemanticBody = `
       <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:25px;">
         <article style="background:#F8FAFC; border:1px solid #E2E8F0; padding:25px; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.04);">
           <span style="background:#D4AF37; color:#0A192F; font-size:11px; font-weight:bold; padding:3px 8px; border-radius:4px; text-transform:uppercase;">🔥 Mega New Launch</span>
-          <h3 style="margin-top:10px; font-size:22px;"><a href="/project/harico-divaam" style="color:#0A192F; text-decoration:none;">Harico Diwaam (Kiwale - Ravet)</a></h3>
+          <h3 style="margin-top:10px; font-size:22px;"><a href="/project/harico-diwaam-kiwale" style="color:#0A192F; text-decoration:none;">Harico Diwaam (Kiwale - Ravet)</a></h3>
           <p style="color:#64748B; line-height:1.5;">Tallest 24-storey iconic sky towers in Kiwale-Ravet directly opposite Sentosa Water Park on the Mukai Chowk corridor. Features 100+ resort amenities, 24th floor observation deck, and creator studios.</p>
           <ul style="list-style:none; padding:0; line-height:1.8; font-size:14px; color:#334155;">
             <li><strong>Configurations:</strong> 2 & 3 BHK (724 - 1108 sq.ft carpet)</li>
@@ -1612,12 +1612,12 @@ const rootSemanticBody = `
             <li><strong>Target Possession:</strong> December 2030</li>
             <li><strong>MahaRERA Registration:</strong> PR1260002502389</li>
           </ul>
-          <a href="/project/harico-divaam" style="color:#2563EB; font-weight:bold; text-decoration:none;">Explore Harico Diwaam Floor Plans &rarr;</a>
+          <a href="/project/harico-diwaam-kiwale" style="color:#2563EB; font-weight:bold; text-decoration:none;">Explore Harico Diwaam Floor Plans &rarr;</a>
         </article>
 
         <article style="background:#F8FAFC; border:1px solid #E2E8F0; padding:25px; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.04);">
           <span style="background:#0A192F; color:#FFF; font-size:11px; font-weight:bold; padding:3px 8px; border-radius:4px; text-transform:uppercase;">⚡ Fast-Moving Inventory</span>
-          <h3 style="margin-top:10px; font-size:22px;"><a href="/project/harico-edge" style="color:#0A192F; text-decoration:none;">Harico Edge (Punawale)</a></h3>
+          <h3 style="margin-top:10px; font-size:22px;"><a href="/project/harico-edge-punawale" style="color:#0A192F; text-decoration:none;">Harico Edge (Punawale)</a></h3>
           <p style="color:#64748B; line-height:1.5;">Zero-wastage 2 & 3 BHK luxury residences with dual private balconies located near Bhumkar Chowk, 2 minutes from Mumbai-Pune Expressway and 12 minutes to Hinjewadi IT Park.</p>
           <ul style="list-style:none; padding:0; line-height:1.8; font-size:14px; color:#334155;">
             <li><strong>Configurations:</strong> 2 & 3 BHK (741 - 1148 sq.ft carpet)</li>
@@ -1625,12 +1625,12 @@ const rootSemanticBody = `
             <li><strong>Target Possession:</strong> June 2030</li>
             <li><strong>MahaRERA Registration:</strong> P52100031773</li>
           </ul>
-          <a href="/project/harico-edge" style="color:#2563EB; font-weight:bold; text-decoration:none;">Explore Harico Edge Floor Plans &rarr;</a>
+          <a href="/project/harico-edge-punawale" style="color:#2563EB; font-weight:bold; text-decoration:none;">Explore Harico Edge Floor Plans &rarr;</a>
         </article>
 
         <article style="background:#F8FAFC; border:1px solid #E2E8F0; padding:25px; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.04);">
           <span style="background:#475569; color:#FFF; font-size:11px; font-weight:bold; padding:3px 8px; border-radius:4px; text-transform:uppercase;">🏢 Established Community</span>
-          <h3 style="margin-top:10px; font-size:22px;"><a href="/project/harico-pride" style="color:#0A192F; text-decoration:none;">Harico Pride (Punawale)</a></h3>
+          <h3 style="margin-top:10px; font-size:22px;"><a href="/project/harico-pride-punawale" style="color:#0A192F; text-decoration:none;">Harico Pride (Punawale)</a></h3>
           <p style="color:#64748B; line-height:1.5;">Spacious 2 & 3 BHK homes with largest usable carpets and rooftop infinity swimming pool located near Bhiku Vallabh Kale School in central Punawale.</p>
           <ul style="list-style:none; padding:0; line-height:1.8; font-size:14px; color:#334155;">
             <li><strong>Configurations:</strong> 2 & 3 BHK (765 - 1180 sq.ft carpet)</li>
@@ -1638,7 +1638,7 @@ const rootSemanticBody = `
             <li><strong>Target Possession:</strong> June 2027</li>
             <li><strong>MahaRERA Registration:</strong> P52100018471</li>
           </ul>
-          <a href="/project/harico-pride" style="color:#2563EB; font-weight:bold; text-decoration:none;">Explore Harico Pride Floor Plans &rarr;</a>
+          <a href="/project/harico-pride-punawale" style="color:#2563EB; font-weight:bold; text-decoration:none;">Explore Harico Pride Floor Plans &rarr;</a>
         </article>
       </div>
     </section>
@@ -1750,16 +1750,26 @@ const urlEntries = [
   }))
 ];
 
+function xmlEscape(str) {
+  if (!str) return '';
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${urlEntries.map(u => `  <url>
-    <loc>${u.loc}</loc>
+    <loc>${xmlEscape(u.loc)}</loc>
     <lastmod>${today}</lastmod>
     <changefreq>daily</changefreq>
     <priority>${u.priority}</priority>${u.images.map(img => `
     <image:image>
-      <image:loc>${img.loc}</image:loc>
+      <image:loc>${xmlEscape(img.loc)}</image:loc>
       <image:title><![CDATA[${img.title}]]></image:title>
       <image:caption><![CDATA[${img.caption}]]></image:caption>
     </image:image>`).join('')}
@@ -1775,7 +1785,7 @@ console.log(`[Prerender] Generated Google Image XML sitemap with ${urlEntries.le
 const rssXml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Harico Estates — Official Real Estate & New Launch Updates</title>
+    <title>Harico Estates — Official Real Estate &amp; New Launch Updates</title>
     <link>https://haricoestates.in/</link>
     <description>Official updates, floor plans, pricing, and MahaRERA milestones for Harico Diwaam (Kiwale) and Harico Edge (Punawale) by Sentosa Developers.</description>
     <language>en-in</language>
@@ -1783,22 +1793,22 @@ const rssXml = `<?xml version="1.0" encoding="UTF-8"?>
     <atom:link href="https://haricoestates.in/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Mega Launch: Harico Diwaam Kiwale — Tallest 24-Storey Towers Opposite Sentosa</title>
-      <link>https://haricoestates.in/project/harico-divaam</link>
-      <guid>https://haricoestates.in/project/harico-divaam</guid>
+      <link>https://haricoestates.in/project/harico-diwaam-kiwale</link>
+      <guid>https://haricoestates.in/project/harico-diwaam-kiwale</guid>
       <pubDate>${nowRfc822}</pubDate>
       <description><![CDATA[Harico Diwaam in Kiwale Ravet features 5 iconic 24-storey sky towers across 5 acres starting ₹70.00 Lacs* (3 BHK from ₹89.90 Lacs*). 100+ resort amenities. MahaRERA PR1260002502389.]]></description>
     </item>
     <item>
       <title>Harico Edge Punawale — Ultra-Luxury 2 &amp; 3 BHK Homes near Bhumkar Chowk</title>
-      <link>https://haricoestates.in/project/harico-edge</link>
-      <guid>https://haricoestates.in/project/harico-edge</guid>
+      <link>https://haricoestates.in/project/harico-edge-punawale</link>
+      <guid>https://haricoestates.in/project/harico-edge-punawale</guid>
       <pubDate>${nowRfc822}</pubDate>
       <description><![CDATA[Harico Edge offers spacious 2 & 3 BHK luxury flats with dual private balconies starting ₹74.00 Lacs* near Expressway & 12 mins to Hinjewadi IT Park. MahaRERA P52100031773.]]></description>
     </item>
     <item>
       <title>Harico Pride Punawale — Expansive Usable Carpets &amp; Rooftop Pool</title>
-      <link>https://haricoestates.in/project/harico-pride</link>
-      <guid>https://haricoestates.in/project/harico-pride</guid>
+      <link>https://haricoestates.in/project/harico-pride-punawale</link>
+      <guid>https://haricoestates.in/project/harico-pride-punawale</guid>
       <pubDate>${nowRfc822}</pubDate>
       <description><![CDATA[Harico Pride near Bhiku Vallabh Kale School offers 2 & 3 BHK homes with largest carpets from ₹78.00 Lacs*. MahaRERA P52100018471.]]></description>
     </item>

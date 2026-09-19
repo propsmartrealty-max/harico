@@ -45,7 +45,7 @@ export function createProjectCard(project: Project): HTMLElement {
             <span class="status-radar-dot ${project.status === 'Ongoing' ? 'radar-pulse-ongoing' : ''}"></span>
             <span class="status-text">${project.status}</span>
           </div>
-          ${project.slug === 'harico-divaam' ? `
+          ${project.slug === 'harico-diwaam-kiwale' || project.slug === 'harico-divaam' ? `
             <div class="launch-flagship-pill liquid-glass-pill liquid-glass-pill-gold">
               <i class="fa-solid fa-crown text-gold mr-1"></i> Mega Launch
             </div>
