@@ -144,7 +144,7 @@ export const generateOrganizationSchema = () => {
 
 export const generateProjectSchema = (project: Project) => {
     let alternateNames = [`Sentosa ${project.title}`, `${project.title} by Sentosa Group`];
-    if (project.slug === 'harico-diwaam-kiwale' || project.slug === 'harico-divaam' || project.slug === 'harico-diwaam') {
+    if (project.slug === 'harico-diwaam-kiwale' || project.slug === 'harico-divaam') {
         alternateNames = [
             'Harico Diwaam',
             'Harico Diwaam Kiwale',
@@ -178,7 +178,7 @@ export const generateProjectSchema = (project: Project) => {
         ];
     }
 
-    const isDiwaam = project.slug === 'harico-diwaam-kiwale' || project.slug === 'harico-divaam' || project.slug === 'harico-diwaam';
+    const isDiwaam = project.slug === 'harico-diwaam-kiwale' || project.slug === 'harico-divaam';
 
     return {
         "@context": "https://schema.org",
@@ -240,6 +240,9 @@ export const generateProjectSchema = (project: Project) => {
 };
 
 export const generateProductSchema = (project: Project) => {
+    const isDiwaam = project.slug === 'harico-diwaam-kiwale' || project.slug === 'harico-divaam';
+    const isEdge = project.slug === 'harico-edge-punawale' || project.slug === 'harico-edge';
+
     return {
         "@context": "https://schema.org",
         "@type": "Product",
@@ -258,8 +261,8 @@ export const generateProductSchema = (project: Project) => {
         "offers": {
             "@type": "AggregateOffer",
             "priceCurrency": "INR",
-            "lowPrice": (project.slug === 'harico-diwaam-kiwale' || project.slug === 'harico-divaam' || project.slug === 'harico-diwaam') ? "7000000" : ((project.slug === 'harico-edge-punawale' || project.slug === 'harico-edge') ? "7400000" : "7800000"),
-            "highPrice": (project.slug === 'harico-diwaam-kiwale' || project.slug === 'harico-divaam' || project.slug === 'harico-diwaam') ? "10800000" : ((project.slug === 'harico-edge-punawale' || project.slug === 'harico-edge') ? "11800000" : "11500000"),
+            "lowPrice": isDiwaam ? "7000000" : (isEdge ? "7400000" : "7800000"),
+            "highPrice": isDiwaam ? "10800000" : (isEdge ? "11800000" : "11500000"),
             "offerCount": "120",
             "priceValidUntil": "2027-12-31",
             "availability": "https://schema.org/InStock",
@@ -313,7 +316,7 @@ export const generateProductSchema = (project: Project) => {
                 "image": `https://haricoestates.in${project.image}`
             },
             "ratingValue": 4.9,
-            "reviewCount": (project.slug === 'harico-diwaam-kiwale' || project.slug === 'harico-divaam' || project.slug === 'harico-diwaam') ? 148 : 126,
+            "reviewCount": isDiwaam ? 148 : 126,
             "bestRating": 5,
             "worstRating": 1
         },
@@ -333,10 +336,10 @@ export const generateProductSchema = (project: Project) => {
                 },
                 "author": {
                     "@type": "Person",
-                    "name": (project.slug === 'harico-diwaam-kiwale' || project.slug === 'harico-divaam' || project.slug === 'harico-diwaam') ? "Vikram Malhotra" : "Aniket Kulkarni"
+                    "name": isDiwaam ? "Vikram Malhotra" : "Aniket Kulkarni"
                 },
                 "datePublished": "2026-02-18",
-                "reviewBody": (project.slug === 'harico-diwaam-kiwale' || project.slug === 'harico-divaam' || project.slug === 'harico-diwaam')
+                "reviewBody": isDiwaam
                     ? "Harico Diwaam is the finest high-rise development in Kiwale Ravet. 24 storeys with stunning views of Sentosa and Sahyadri mountains. Very transparent booking process and trusted Sentosa developers."
                     : "Booked our 3 BHK flat at Harico Edge Punawale. The layout is zero wastage, dual balconies are huge, and connectivity to Bhumkar Chowk and Hinjewadi IT Park is incredible."
             }
@@ -466,7 +469,7 @@ export const generateProjectFaqSchema = (project: Project) => {
                 text: "Harico Edge is just 10 minutes from Phoenix Mall of the Millennium (Wakad), 2 minutes from Mumbai-Pune Expressway, and 15 minutes from Hinjewadi Rajiv Gandhi Infotech Park Phase 1."
             }
         ];
-    } else if (project.slug === 'harico-diwaam-kiwale' || project.slug === 'harico-divaam' || project.slug === 'harico-diwaam') {
+    } else if (project.slug === 'harico-diwaam-kiwale' || project.slug === 'harico-divaam') {
         faqs = [
             {
                 name: "What is the starting price for 2 BHK and 3 BHK flats in Harico Divaam / Diwaam Kiwale?",

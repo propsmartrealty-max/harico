@@ -26,26 +26,48 @@ const routeSEOMap: Record<string, RouteSEO> = {
     ogImage: 'https://haricoestates.in/harico_logo.png',
     canonical: 'https://haricoestates.in/'
   },
-  '/project/harico-divaam': {
+  '/project/harico-diwaam-kiwale': {
     title: 'Harico Diwaam Kiwale | Sentosa Developers | 2 & 3 BHK Sky Towers',
     description: 'Harico Diwaam in Kiwale Ravet by Sentosa Developers: 24-storey luxury sky towers opposite Sentosa Water Park starting ₹70.00 Lacs* (3 BHK from ₹89.90 Lacs* onwards). Possession Dec 2030. 100+ Amenities, 5 Iconic Sky Towers. MahaRERA PR1260002502389. Call +91 7744009295.',
     keywords: 'Harico Diwaam, Harico Diwaam Kiwale, Harico Kiwale, Harico Divaam, Harico Divaam Kiwale, Harico new launch, Harico new launch Kiwale, Harico new launch Pune, Harico Diwaam new launch, Harico Divaam new launch, Harico Diwaam Kiwale new launch, Sentosa Diwaam, Sentosa Divaam, Sentosa Harico Diwaam, Sentosa Harico Divaam, Codename Divine Kiwale, Harico Diwaam Price, Harico Divaam Price, Harico Diwaam 2 BHK, Harico Diwaam 3 BHK, Harico Diwaam Floor Plan, Harico Diwaam Brochure PDF, Harico Diwaam Sample Flat, Harico Diwaam RERA PR1260002502389, Harico Diwaam Possession December 2030, Harico Diwaam 24 Storey Towers, Tallest Towers in Kiwale Ravet, 5 Sky Towers Kiwale, Flats opposite Sentosa Water Park, Flats near Mukai Chowk, Symbiosis University Kiwale, Kiwale Ravet Real Estate, 2 BHK under 75 lakh Kiwale, 3 BHK under 1 crore Kiwale, Contact 7744009295, हरिको दिवाम किवाळे, हॅरिको दिवाम, हरिको किवाळे, हरिको दिवाम नवीन लाँच',
     ogImage: 'https://haricoestates.in/assets/harico-divaam-hero.jpg',
-    canonical: 'https://haricoestates.in/project/harico-divaam'
+    canonical: 'https://haricoestates.in/project/harico-diwaam-kiwale'
   },
-  '/project/harico-edge': {
+  '/project/harico-edge-punawale': {
     title: 'Harico Edge Punawale | Sentosa Developers | 2 & 3 BHK Luxury Residences',
     description: 'Harico Edge in Punawale by Sentosa Developers. Ultra-premium 2 & 3 BHK flats starting ₹74 Lacs* near Bhumkar Chowk, 2 mins to Expressway & 12 mins to Hinjewadi. Possession June 2030. MahaRERA P52100031773. Call +91 7744009295.',
     keywords: 'Harico Punawale, Sentosa Punawale, Sentosa Punwale, Harico Edge, Harico Edge Punawale, Sentosa Edge, Sentosa Edge Punawale, Sentosa Harico Edge, Harico Estates Punawale, Harico Edge Price, Harico Edge Price List, Harico Edge Floor Plan, Harico Edge 2 BHK Punawale, Harico Edge 3 BHK Punawale, Harico Edge Brochure PDF, Harico Edge Sample Flat, Harico Edge RERA P52100031773, Harico Edge Possession June 2030, Harico Edge Contact 7744009295, Sentosa Developers Punawale, Flats near Bhumkar Chowk, Flats near Akshara International School, Flats near Hinjewadi IT Park, 2 BHK with 2 Balconies Punawale, 2 BHK under 75 lakh Punawale, 3 BHK under 1 crore Punawale, हरिको एज पुनावळे, हॅरिको एज, हरिको पुनावळे, हरिको एज पुनावळे जून 2030',
     ogImage: 'https://haricoestates.in/assets/harico-edge-hero.png',
-    canonical: 'https://haricoestates.in/project/harico-edge'
+    canonical: 'https://haricoestates.in/project/harico-edge-punawale'
   },
-  '/project/harico-pride': {
+  '/project/harico-pride-punawale': {
     title: 'Harico Pride Punawale | Sentosa Developers | 2 & 3 BHK Ready & Near-Possession Flats',
     description: 'Harico Pride in Punawale by Sentosa Developers near Bhiku Vallabh Kale School. Largest carpet layouts, rooftop pool & 2 mins to Expressway. MahaRERA P52100018471. Call +91 7744009295.',
     keywords: 'Harico Punawale, Sentosa Punawale, Sentosa Punwale, Harico Pride, Harico Pride Punawale, Sentosa Pride Punawale, Sentosa Pride Phase 1 2 3 Punawale, Harico Estates Pride, Harico Pride 2 BHK, Harico Pride 3 BHK, Harico Pride Price, Harico Pride Floor Plan, Harico Pride Brochure, Harico Pride RERA P52100018471, Harico Pride Contact 7744009295, Flats near Bhumkar Chowk, Punawale Largest Carpet Flats, 2 BHK under 75 lakh Punawale, 3 BHK under 1 crore Punawale, Sentosa Developers Punawale, हरिको प्राईड पुनावळे',
     ogImage: 'https://haricoestates.in/harico_logo.png',
-    canonical: 'https://haricoestates.in/project/harico-pride'
+    canonical: 'https://haricoestates.in/project/harico-pride-punawale'
+  },
+  // Legacy aliases pointing to canonical destinations
+  '/project/harico-divaam': {
+    title: 'Harico Diwaam Kiwale | Sentosa Developers | 2 & 3 BHK Sky Towers',
+    description: 'Harico Diwaam in Kiwale Ravet by Sentosa Developers: 24-storey luxury sky towers opposite Sentosa Water Park starting ₹70.00 Lacs* (3 BHK from ₹89.90 Lacs* onwards). Possession Dec 2030. 100+ Amenities, 5 Iconic Sky Towers. MahaRERA PR1260002502389. Call +91 7744009295.',
+    keywords: 'Harico Diwaam, Harico Diwaam Kiwale, Harico Kiwale, Harico Divaam, Harico Divaam Kiwale',
+    ogImage: 'https://haricoestates.in/assets/harico-divaam-hero.jpg',
+    canonical: 'https://haricoestates.in/project/harico-diwaam-kiwale'
+  },
+  '/project/harico-edge': {
+    title: 'Harico Edge Punawale | Sentosa Developers | 2 & 3 BHK Luxury Residences',
+    description: 'Harico Edge in Punawale by Sentosa Developers. Ultra-premium 2 & 3 BHK flats starting ₹74 Lacs* near Bhumkar Chowk, 2 mins to Expressway & 12 mins to Hinjewadi. Possession June 2030. MahaRERA P52100031773. Call +91 7744009295.',
+    keywords: 'Harico Punawale, Sentosa Punawale, Harico Edge, Harico Edge Punawale, Sentosa Edge Punawale',
+    ogImage: 'https://haricoestates.in/assets/harico-edge-hero.png',
+    canonical: 'https://haricoestates.in/project/harico-edge-punawale'
+  },
+  '/project/harico-pride': {
+    title: 'Harico Pride Punawale | Sentosa Developers | 2 & 3 BHK Ready & Near-Possession Flats',
+    description: 'Harico Pride in Punawale by Sentosa Developers near Bhiku Vallabh Kale School. Largest carpet layouts, rooftop pool & 2 mins to Expressway. MahaRERA P52100018471. Call +91 7744009295.',
+    keywords: 'Harico Punawale, Sentosa Punawale, Harico Pride, Harico Pride Punawale',
+    ogImage: 'https://haricoestates.in/harico_logo.png',
+    canonical: 'https://haricoestates.in/project/harico-pride-punawale'
   },
   '/location/punawale': {
     title: 'Harico Punawale & Sentosa Punawale | 2 & 3 BHK Luxury Flats in Punawale, Pune',

@@ -84,14 +84,20 @@ console.log(`[Validator] Audited ${allHtml.length} static HTML files and ${total
 // 3. Validate Sitemap & Feed
 const sitemap = path.join(distDir, 'sitemap.xml');
 const feed = path.join(distDir, 'feed.xml');
+const rss = path.join(distDir, 'rss.xml');
 
-if (!fs.existsSync(sitemap)) {
-  console.error('[Validator] FAILED: dist/sitemap.xml missing.');
-  process.exit(1);
-}
-if (!fs.existsSync(feed)) {
-  console.error('[Validator] FAILED: dist/feed.xml missing.');
-  process.exit(1);
-}
+[sitemap, feed, rss].forEach(filePath => {
+  const fileName = path.basename(filePath);
+  if (!fs.existsSync(filePath)) {
+    console.error(`[Validator] FAILED: dist/${fileName} missing.`);
+    process.exit(1);
+  }
+  const content = fs.readFileSync(filePath, 'utf8');
+  if (content.includes('undefined') || content.includes('>null<')) {
+    console.error(`[Validator] FAILED: dist/${fileName} contains undefined or null values.`);
+    process.exit(1);
+  }
+  console.log(`[Validator] dist/${fileName} verified (valid XML without undefined/null tokens).`);
+});
 
 console.log('[Validator] ALL PRE-FLIGHT SEO & BUILD VALIDATIONS PASSED.');

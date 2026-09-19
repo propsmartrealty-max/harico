@@ -225,7 +225,7 @@ const legacySlugs: Record<string, string> = {
 router.add('/project', (params, slug) => {
     mainAppContainer.innerHTML = '';
 
-    if (slug && legacySlugs[slug]) {
+    if (slug && legacySlugs[slug] && legacySlugs[slug] !== slug) {
         const newSlug = legacySlugs[slug];
         router.navigate(`/project/${newSlug}`);
         return;

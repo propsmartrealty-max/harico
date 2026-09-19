@@ -1745,7 +1745,11 @@ const urlEntries = [
     loc: `https://haricoestates.in/articles/${a.slug}`,
     priority: '0.8',
     images: [
-      { loc: 'https://haricoestates.in/assets/harico-divaam-hero.jpg', title: a.title, caption: a.desc }
+      {
+        loc: a.image ? (a.image.startsWith('http') ? a.image : `https://haricoestates.in${a.image.startsWith('/') ? a.image : '/' + a.image}`) : 'https://haricoestates.in/assets/harico-divaam-hero.jpg',
+        title: a.title,
+        caption: a.metaDescription || a.summary || a.title
+      }
     ]
   }))
 ];
@@ -1818,7 +1822,7 @@ const rssXml = `<?xml version="1.0" encoding="UTF-8"?>
       <link>https://haricoestates.in/articles/${a.slug}</link>
       <guid>https://haricoestates.in/articles/${a.slug}</guid>
       <pubDate>${nowRfc822}</pubDate>
-      <description><![CDATA[${a.desc}]]></description>
+      <description><![CDATA[${a.metaDescription || a.summary || a.title}]]></description>
     </item>`).join('')}
   </channel>
 </rss>`;
@@ -1833,7 +1837,7 @@ console.log('[Prerender] Generated live RSS & Atom feed (feed.xml, rss.xml) for 
 fs.writeFileSync(path.join(distDir, '404.html'), template, 'utf-8');
 console.log('[Prerender] Generated dist/404.html for Cloudflare Pages SPA fallback.');
 
-// 6. Ensure Cloudflare Pages special configuration files are in dist/
+// 7. Ensure Cloudflare Pages special configuration files are in dist/
 const cfFiles = ['_headers', '_routes.json', '_redirects'];
 cfFiles.forEach(file => {
   const src = path.join(publicDir, file);
@@ -1844,5 +1848,41 @@ cfFiles.forEach(file => {
   }
 });
 
-console.log('[Prerender] Complete. Dedicated Cloudflare Pages Full-Body Semantic Prerendering Ready.');
+// 8. Ensure public_html (for Apache/cPanel deployment) is synchronized with dist/
+const publicHtmlDir = path.resolve(__dirname, '../public_html');
+if (fs.existsSync(publicHtmlDir)) {
+  console.log('[Prerender] Synchronizing dist/ to public_html/ for Apache/cPanel deployment...');
+  
+  function copyRecursive(src, dest) {
+    if (!fs.existsSync(dest)) fs.mkdirSync(dest, { recursive: true });
+    const entries = fs.readdirSync(src, { withFileTypes: true });
+    for (const entry of entries) {
+      const srcPath = path.join(src, entry.name);
+      const destPath = path.join(dest, entry.name);
+      if (entry.isDirectory()) {
+        copyRecursive(srcPath, destPath);
+      } else {
+        fs.copyFileSync(srcPath, destPath);
+      }
+    }
+  }
+
+  // Clean obsolete assets in publicHtmlDir/assets before copy
+  const publicHtmlAssets = path.join(publicHtmlDir, 'assets');
+  if (fs.existsSync(publicHtmlAssets)) {
+    const distAssets = new Set(fs.readdirSync(path.join(distDir, 'assets')));
+    const currentHtmlAssets = fs.readdirSync(publicHtmlAssets);
+    for (const asset of currentHtmlAssets) {
+      if (!distAssets.has(asset)) {
+        fs.unlinkSync(path.join(publicHtmlAssets, asset));
+        console.log(`[Prerender] Removed obsolete asset from public_html: ${asset}`);
+      }
+    }
+  }
+
+  copyRecursive(distDir, publicHtmlDir);
+  console.log('[Prerender] Successfully synchronized public_html/.');
+}
+
+console.log('[Prerender] Complete. Dedicated Cloudflare Pages & Apache/cPanel Semantic Prerendering Ready.');
 
