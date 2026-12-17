@@ -96,7 +96,7 @@ export function createTestimonials(): HTMLElement {
   style.textContent = `
     .testimonials-section {
       background-color: #F8FAFC;
-      padding: 90px 0;
+      padding: 64px 0;
     }
     
     .testimonial-card {
@@ -181,6 +181,9 @@ export function createTestimonials(): HTMLElement {
     @media (max-width: 900px) {
       .testimonials-grid {
         grid-template-columns: 1fr;
+      }
+      .test-quote-text {
+        min-height: auto;
       }
     }
   `;

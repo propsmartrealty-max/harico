@@ -134,7 +134,7 @@ export function createProjectComparison(): HTMLElement {
   style.textContent = `
     .project-comparison-section {
       background: #FFFFFF;
-      padding: 90px 0;
+      padding: 64px 0;
     }
     
     .comparison-table-wrapper {

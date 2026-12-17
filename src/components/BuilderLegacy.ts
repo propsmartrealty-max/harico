@@ -90,7 +90,7 @@ export function createBuilderLegacy(): HTMLElement {
   const style = document.createElement('style');
   style.textContent = `
     .builder-legacy-section {
-      padding: 90px 0;
+      padding: 64px 0;
       background: #FFFFFF;
       position: relative;
     }
@@ -324,7 +324,8 @@ export function createBuilderLegacy(): HTMLElement {
     @media (max-width: 900px) {
       .legacy-refined-header {
         grid-template-columns: 1fr;
-        padding: 25px;
+        padding: 22px 18px;
+        gap: 20px;
       }
       .legacy-stat-group {
         flex-direction: column;

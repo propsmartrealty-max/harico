@@ -95,8 +95,6 @@ export function createHero(): HTMLElement {
               <i class="fa-solid fa-arrow-right ml-2"></i>
             </button>
           </div>
-            </button>
-          </div>
 
         </div>
       </div>
@@ -159,7 +157,7 @@ export function createHero(): HTMLElement {
       align-items: center;
       justify-content: center;
       color: #FFFFFF;
-      padding: 130px 0 90px;
+      padding: 115px 0 90px;
       overflow: hidden;
     }
 
@@ -232,6 +230,8 @@ export function createHero(): HTMLElement {
     .hero-launch-banner-pill {
       display: inline-flex;
       align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
       gap: 8px;
       background: linear-gradient(135deg, rgba(212, 175, 55, 0.25) 0%, rgba(10, 25, 47, 0.9) 100%);
       border: 1.5px solid var(--color-gold);
@@ -255,6 +255,7 @@ export function createHero(): HTMLElement {
     .launch-live-dot {
       width: 10px;
       height: 10px;
+      flex-shrink: 0;
       background: #EF4444;
       border-radius: 50%;
       display: inline-block;
@@ -363,7 +364,7 @@ export function createHero(): HTMLElement {
       display: grid;
       grid-template-columns: 1.2fr 1.2fr 1.1fr auto;
       gap: 16px;
-      align-items: center;
+      align-items: end;
     }
     
     .finder-input-box {
@@ -387,7 +388,10 @@ export function createHero(): HTMLElement {
       border: 1px solid rgba(255, 255, 255, 0.22);
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
-      padding: 12px 14px;
+      padding: 0 14px;
+      height: 48px;
+      min-height: 48px;
+      width: 100%;
       border-radius: 12px;
       color: #FFFFFF;
       font-size: 0.88rem;
@@ -396,6 +400,7 @@ export function createHero(): HTMLElement {
       cursor: pointer;
       transition: all 0.25s ease;
       font-family: var(--font-body);
+      text-overflow: ellipsis;
     }
 
     .finder-select-clean option {
@@ -410,9 +415,9 @@ export function createHero(): HTMLElement {
     }
     
     .btn-finder-action {
-      padding: 13px 26px;
+      padding: 0 26px;
       white-space: nowrap;
-      height: 100%;
+      height: 48px;
       border-radius: 9999px;
       font-size: 0.88rem;
       font-weight: 700;
@@ -585,8 +590,13 @@ export function createHero(): HTMLElement {
 
     @media (max-width: 600px) {
       .hero-section-refined {
-        padding: 100px 16px 80px;
+        padding: 92px 16px 64px;
         min-height: 100svh; /* Safe viewport height for mobile browsers */
+      }
+
+      .hero-finder-card {
+        padding: 18px 16px;
+        border-radius: 18px;
       }
 
       .hero-container-refined {

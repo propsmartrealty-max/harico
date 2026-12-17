@@ -96,8 +96,8 @@ export class AnimationEngine {
 
     const options: IntersectionObserverInit = {
       root: null,
-      rootMargin: '0px 0px -50px 0px',
-      threshold: 0.1
+      rootMargin: '50px 0px 50px 0px',
+      threshold: 0
     };
 
     this.observer = new IntersectionObserver((entries) => {
@@ -116,7 +116,13 @@ export class AnimationEngine {
     }, options);
 
     document.querySelectorAll('.lux-reveal, .lux-stagger, .section, .milestone-card-refined, .project-card-3d').forEach((el) => {
-      this.observer?.observe(el);
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight + 250) {
+        el.classList.add('lux-in-view');
+        el.querySelectorAll<HTMLElement>('[data-counter-target]').forEach(c => this.animateCounter(c));
+      } else {
+        this.observer?.observe(el);
+      }
     });
   }
 

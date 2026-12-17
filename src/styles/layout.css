@@ -54,10 +54,15 @@
     }
 
     .section {
-        padding: var(--spacing-lg) 0;
+        padding: 40px 0 !important;
+    }
+
+    main > .section:first-child:not(.hero-section-refined),
+    main > .legal-page-container:first-child {
+        padding-top: 92px !important;
     }
 
     .container {
-        padding: 0 var(--spacing-sm);
+        padding: 0 var(--spacing-md);
     }
 }

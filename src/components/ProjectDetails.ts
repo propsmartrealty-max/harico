@@ -358,7 +358,9 @@ export function createProjectDetails(project: any): HTMLElement {
       </div>
       <div class="location-map">
         <div style="border-radius:12px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,0.1); border:1px solid #E2E8F0;">
-          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d121059.0436043232!2d73.79292636283737!3d18.52460355403067!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bc2e9d924155%3A0x6b77c57f7243c3d5!2sPunawale%2C%20Pimpri-Chinchwad%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1707010000000!5m2!1sen!2sin" width="100%" height="420" style="border:0; display:block;" allowfullscreen="" loading="lazy"></iframe>
+          <iframe src="${project.location.toLowerCase().includes('kiwale')
+            ? 'https://maps.google.com/maps?q=Harico%20Diwaam%20Opposite%20Sentosa%20Water%20Park%20Kiwale%20Pune&t=&z=15&ie=UTF8&iwloc=&output=embed'
+            : 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d121059.0436043232!2d73.79292636283737!3d18.52460355403067!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bc2e9d924155%3A0x6b77c57f7243c3d5!2sPunawale%2C%20Pimpri-Chinchwad%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1707010000000!5m2!1sen!2sin'}" width="100%" height="420" style="border:0; display:block;" allowfullscreen="" loading="lazy"></iframe>
         </div>
       </div>
     </div>
@@ -475,8 +477,7 @@ export function createProjectDetails(project: any): HTMLElement {
   const pageStyle = document.createElement('style');
   pageStyle.textContent = `
     .pd-hero {
-      height: 65vh;
-      min-height: 520px;
+      min-height: 500px;
       width: 100%;
       background-size: cover;
       background-position: center;
@@ -485,8 +486,7 @@ export function createProjectDetails(project: any): HTMLElement {
       display: flex;
       align-items: center;
       justify-content: center;
-      margin-top: -90px;
-      padding-top: 90px;
+      padding: 112px 0 60px;
     }
 
     /* Desktop: re-enable parallax for non-touch devices */
@@ -578,7 +578,7 @@ export function createProjectDetails(project: any): HTMLElement {
 
     .hero-rera-badge {
       position: absolute;
-      top: -20px;
+      top: 0;
       right: 0;
       background: rgba(255, 255, 255, 0.98);
       backdrop-filter: blur(10px);
@@ -634,14 +634,15 @@ export function createProjectDetails(project: any): HTMLElement {
       }
       .pd-hero {
         height: auto;
-        padding: 100px 0 50px;
+        min-height: 420px;
+        padding: 96px 0 50px;
         background-attachment: scroll !important;
       }
     }
 
     @media (max-width: 768px) {
       .pd-hero {
-        padding: 90px 16px 50px;
+        padding: 92px 16px 48px;
         background-attachment: scroll !important;
       }
 

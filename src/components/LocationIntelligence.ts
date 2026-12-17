@@ -131,7 +131,7 @@ export function createLocationIntelligence(): HTMLElement {
   style.textContent = `
     .location-hub-section {
       background-color: #FFFFFF;
-      padding: 90px 0;
+      padding: 64px 0;
     }
     
     .loc-filter-btn {

@@ -53,8 +53,8 @@ export function createAmenities(): HTMLElement {
   const style = document.createElement('style');
   style.textContent = `
     .amenities-section {
-      background-color: var(--color-primary-bg);
-      padding: 5rem 0;
+      background-color: #F8FAFC;
+      padding: 64px 0;
     }
     
     .section-heading-center {

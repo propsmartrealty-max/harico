@@ -110,5 +110,27 @@ export function createArticleDetail(article: Article): HTMLElement {
     </div>
   `;
 
+  const style = document.createElement('style');
+  style.textContent = `
+    .article-detail-section {
+      padding-top: 105px;
+      background: #FFFFFF;
+    }
+    .article-rich-content table {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border-collapse: collapse;
+    }
+    @media (max-width: 768px) {
+      .article-detail-section {
+        padding-top: 88px;
+      }
+    }
+  `;
+  section.appendChild(style);
+
   return section;
 }

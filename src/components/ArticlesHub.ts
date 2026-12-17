@@ -72,5 +72,53 @@ export function createArticlesHub(): HTMLElement {
     </div>
   `;
 
+  const style = document.createElement('style');
+  style.textContent = `
+    .articles-hub-section {
+      padding-top: 110px;
+      background: #F8FAFC;
+    }
+    .article-img-box {
+      position: relative;
+      height: 210px;
+      width: 100%;
+      overflow: hidden;
+      background: #0A192F;
+    }
+    .article-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .article-img-box .badge-category {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: #0A192F;
+      color: #D4AF37;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 9999px;
+    }
+    .article-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      white-space: nowrap;
+    }
+    .article-footer {
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .btn-read-more {
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+  `;
+  section.appendChild(style);
+
   return section;
 }

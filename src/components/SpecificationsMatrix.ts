@@ -122,7 +122,7 @@ export function createSpecificationsMatrix(specs?: SpecificationCategory[]): HTM
   style.textContent = `
     .specifications-section {
       background-color: #F8FAFC;
-      padding: 90px 0;
+      padding: 64px 0;
     }
     
     .spec-tabs-header {

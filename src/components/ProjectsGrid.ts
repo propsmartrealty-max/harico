@@ -105,7 +105,7 @@ export function createProjectsGrid(): HTMLElement {
     
     .projects-section {
       background-color: #F8FAFC;
-      padding: 100px 0;
+      padding: 64px 0;
       position: relative;
     }
 
@@ -165,14 +165,15 @@ export function createProjectsGrid(): HTMLElement {
 
     .projects-grid-modern {
       display: grid;
-      gap: 35px;
-      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-      padding: 0 10px;
+      gap: 28px;
+      grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
+      padding: 0;
     }
 
     @media (max-width: 768px) {
       .projects-grid-modern {
         grid-template-columns: 1fr;
+        gap: 22px;
       }
     }
   `;

@@ -175,7 +175,7 @@ export function createEnquireModal(): HTMLElement {
       interestType: intentSelect.value
     };
 
-    // 1. Dispatch lead to propsmartrealty@gmail.com
+    // 1. Dispatch lead via server-side API
     dispatchLead(leadData);
 
     // 2. Format WhatsApp Message

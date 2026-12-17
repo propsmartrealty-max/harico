@@ -47,7 +47,7 @@ export function createContactSection(): HTMLElement {
                   <option value="All Projects">All Projects / General Enquiry</option>
                   <option value="Harico Diwaam (Kiwale-Ravet)">Harico Diwaam (Kiwale - 24 Storeys)</option>
                   <option value="Harico Edge (Punawale)">Harico Edge (Punawale - Near Bhumkar Chowk)</option>
-                  <option value="All Sentosa Projects">All Projects / Investment Advice</option>
+                  <option value="Harico Pride (Punawale)">Harico Pride (Punawale - Near Possession)</option>
                 </select>
               </div>
               <div class="form-group-clean">
@@ -65,8 +65,9 @@ export function createContactSection(): HTMLElement {
               <textarea id="contact-msg" class="input-clean textarea-clean" rows="3" placeholder="Tell us your budget, carpet area preferences, or home loan queries..."></textarea>
             </div>
 
-            <button type="submit" class="btn btn-primary w-full mt-lg btn-contact-submit">
-              <i class="fa-solid fa-paper-plane mr-2"></i> Confirm VIP Site Visit via WhatsApp
+            <button type="submit" class="btn btn-primary w-full mt-lg btn-contact-submit" style="background: #0A192F; color: #FFFFFF; border: 1.5px solid #D4AF37; display: inline-flex; align-items: center; justify-content: center; gap: 8px;">
+              <i class="fa-solid fa-paper-plane" style="color: #D4AF37;"></i>
+              <span>Confirm VIP Site Visit via WhatsApp</span>
             </button>
             <p class="text-xs text-muted text-center mt-xs">🔒 100% Privacy Guaranteed. Direct developer assistance with Zero Brokerage.</p>
           </form>
@@ -125,7 +126,7 @@ export function createContactSection(): HTMLElement {
   style.textContent = `
     .contact-section {
       background-color: #F8FAFC;
-      padding: 90px 0;
+      padding: 64px 0;
     }
 
     .contact-main-grid {
@@ -207,6 +208,9 @@ export function createContactSection(): HTMLElement {
       .form-row-2 {
         grid-template-columns: 1fr;
       }
+      .contact-card-box {
+        padding: 22px 16px;
+      }
     }
   `;
   section.appendChild(style);
@@ -222,7 +226,7 @@ export function createContactSection(): HTMLElement {
       const slot = (section.querySelector('#contact-slot') as HTMLSelectElement)?.value;
       const msg = (section.querySelector('#contact-msg') as HTMLTextAreaElement)?.value;
 
-      // 1. Dispatch lead to propsmartrealty@gmail.com
+      // 1. Dispatch lead via server-side API
       dispatchLead({
         name,
         phone,
@@ -239,7 +243,7 @@ export function createContactSection(): HTMLElement {
       waMsg += `*Selected Project:* ${project}\n`;
       waMsg += `*Time Slot:* ${slot}\n`;
       if (msg) waMsg += `*Requirements:* ${msg}\n`;
-      waMsg += `\n_Lead dispatched to propsmartrealty@gmail.com_`;
+      waMsg += `\n_Please confirm our VIP site visit slot._`;
 
       window.open(`https://wa.me/917744009295?text=${encodeURIComponent(waMsg)}`, '_blank');
       (e.target as HTMLFormElement).reset();

@@ -190,7 +190,7 @@ export function createFaqSection(): HTMLElement {
   style.textContent = `
     .faq-section {
       background-color: #FFFFFF;
-      padding: 90px 0;
+      padding: 64px 0;
     }
     
     .max-w-900 { max-width: 900px; }
@@ -286,6 +286,8 @@ export function createFaqSection(): HTMLElement {
         // Close all
         items.forEach(other => {
           other.classList.remove('active');
+          const otherBtn = other.querySelector('.faq-question-btn');
+          if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
           const otherPane = other.querySelector<HTMLElement>('.faq-answer-pane');
           if (otherPane) otherPane.style.maxHeight = '0';
         });
@@ -293,6 +295,7 @@ export function createFaqSection(): HTMLElement {
         // Open if wasn't active
         if (!isActive && pane) {
           item.classList.add('active');
+          btn?.setAttribute('aria-expanded', 'true');
           pane.style.maxHeight = pane.scrollHeight + 30 + 'px';
         }
       });

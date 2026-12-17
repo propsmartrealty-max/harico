@@ -93,16 +93,16 @@ export function createEmiCalculator(): HTMLElement {
               <!-- Breakdown Stats -->
               <div class="breakdown-grid mt-lg pt-lg border-top-gold">
                 <div class="breakdown-item">
-                  <span class="text-xs text-muted block">Principal Amount</span>
-                  <span class="text-base font-bold text-navy" id="breakdown-principal">₹ 60,00,000</span>
+                  <span class="text-xs text-slate-300 block">Principal Amount</span>
+                  <span class="text-base font-bold text-white" id="breakdown-principal">₹ 60,00,000</span>
                 </div>
                 <div class="breakdown-item">
-                  <span class="text-xs text-muted block">Total Interest Payable</span>
+                  <span class="text-xs text-slate-300 block">Total Interest Payable</span>
                   <span class="text-base font-bold text-accent-gold" id="breakdown-interest">₹ 64,96,467</span>
                 </div>
                 <div class="breakdown-item">
-                  <span class="text-xs text-muted block">Total Payment (Principal + Interest)</span>
-                  <span class="text-lg font-bold text-navy" id="breakdown-total">₹ 1,24,96,467</span>
+                  <span class="text-xs text-slate-300 block">Total Payment (Principal + Interest)</span>
+                  <span class="text-lg font-bold text-white" id="breakdown-total">₹ 1,24,96,467</span>
                 </div>
               </div>
 
@@ -137,10 +137,10 @@ export function createEmiCalculator(): HTMLElement {
   const style = document.createElement('style');
   style.textContent = `
     .emi-calculator-section {
-      background: #FAFBFC;
+      background: #FFFFFF;
       border-top: 1px solid #EFEFEF;
       border-bottom: 1px solid #EFEFEF;
-      padding: 90px 0;
+      padding: 64px 0;
     }
     
     .emi-card-wrapper {
@@ -290,7 +290,7 @@ export function createEmiCalculator(): HTMLElement {
 
     @media (max-width: 900px) {
       .emi-card-wrapper {
-        padding: 25px 15px;
+        padding: 22px 16px;
       }
       .emi-grid {
         grid-template-columns: 1fr;
